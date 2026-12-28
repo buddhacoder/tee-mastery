@@ -1,0 +1,191 @@
+<div id="tm-plan" class="viz-carousel" aria-label="TEE Mastery teaching concepts">
+  <section data-variant="Probe practice" aria-label="Probe practice concept">
+    <div class="tee-product tee-probe" aria-label="Probe practice design">
+      <header class="tee-top"><div><span class="tee-brand">TEE Mastery</span><span class="tee-context">Probe practice</span></div><span class="tee-tag">Planning preview</span></header>
+      <div class="tee-intro"><div><span class="tee-eyebrow">SPATIAL REHEARSAL</span><h2>Learn the move. Predict the view.</h2></div><span class="tee-status">Synthetic demonstration</span></div>
+      <div class="tee-probe-grid">
+        <section class="tee-stage" aria-label="Illustrative control schematic">
+          <div class="tee-panel-heading"><h3>Probe + plane</h3><span class="tee-tag">Illustrative only</span></div>
+          <svg class="tee-schematic" viewBox="0 0 320 230" role="img" aria-labelledby="tee-diagram-title tee-diagram-desc">
+            <title id="tee-diagram-title">Abstract probe control schematic</title><desc id="tee-diagram-desc">Sliders move a diagram of a probe and a symbolic imaging plane. This is not anatomy or a validated ultrasound simulation.</desc>
+            <path class="tee-guide" d="M35 45H285 M35 105H285 M35 165H285 M80 25V190 M160 25V190 M240 25V190"/>
+            <g id="tee-probe-drawing"><path id="tee-probe-shaft" class="tee-shaft" d="M160 22 L160 112 Q160 132 160 148"/><path id="tee-beam" class="tee-beam" d="M160 148 L95 195 L225 195Z"/><circle id="tee-probe-tip" class="tee-tip" cx="160" cy="148" r="9"/></g>
+            <circle class="tee-pivot" cx="160" cy="22" r="5"/>
+          </svg>
+          <div class="tee-reading" id="tee-position-summary" aria-live="polite">Virtual insertion 45% · shaft turn 0° · flexion 0° · lateral 0° · plane 90°</div>
+          <div class="tee-caption">Abstract control motion · no validated anatomy or tissue resistance</div>
+          <div class="tee-cine"><i data-lucide="film" aria-hidden="true"></i><div><strong>Authentic cine placeholder</strong><span>Future paired expert-labeled TEE clips for view recognition and pathology comparison.</span></div></div>
+        </section>
+        <section class="tee-controls" aria-label="Probe movement controls">
+          <div class="tee-panel-heading"><h3>Five distinct controls</h3><span class="tee-tag">On-screen</span></div>
+          <label class="tee-slider-label" for="tee-depth">Advance / withdraw <output id="tee-depth-value" for="tee-depth">45%</output></label><input class="cursor-interaction" id="tee-depth" data-control="depth" type="range" min="0" max="100" value="45" aria-describedby="tee-virtual-note">
+          <label class="tee-slider-label" for="tee-turn">Turn shaft <output id="tee-turn-value" for="tee-turn">0°</output></label><input class="cursor-interaction" id="tee-turn" data-control="turn" type="range" min="-90" max="90" value="0">
+          <label class="tee-slider-label" for="tee-flex">Anteflex / retroflex <output id="tee-flex-value" for="tee-flex">0°</output></label><input class="cursor-interaction" id="tee-flex" data-control="flex" type="range" min="-60" max="60" value="0">
+          <label class="tee-slider-label" for="tee-lateral">Flex left / right <output id="tee-lateral-value" for="tee-lateral">0°</output></label><input class="cursor-interaction" id="tee-lateral" data-control="lateral" type="range" min="-30" max="30" value="0">
+          <label class="tee-slider-label" for="tee-plane">Multiplane angle <output id="tee-plane-value" for="tee-plane">90°</output></label><input class="cursor-interaction" id="tee-plane" data-control="plane" type="range" min="0" max="180" value="90">
+          <div class="tee-caption" id="tee-virtual-note">Virtual ranges are illustrative; insertion is normalized, not centimeters.</div>
+          <div class="tee-input-note"><i data-lucide="mouse-pointer-2" aria-hidden="true"></i><span>Touch, mouse and keyboard fallback available</span></div>
+          <div class="tee-input-note"><i data-lucide="smartphone" aria-hidden="true"></i><span>Phone motion + touch wheels: planned, not connected</span></div>
+        </section>
+      </div>
+      <section class="tee-learning" aria-label="Prediction practice">
+        <div><span class="tee-eyebrow">PREDICT → REVEAL → RETRY</span><h3>Which control adjusts the electronic multiplane angle without turning the shaft?</h3></div>
+        <div class="tee-prediction-actions"><label class="tee-hidden" for="tee-prediction">Your prediction</label><select id="tee-prediction" class="cursor-interaction"><option value="">Choose a prediction</option><option value="plane">Multiplane control</option><option value="depth">Advance / withdraw</option><option value="turn">Turn shaft</option></select><button type="button" class="tee-button tee-primary cursor-interaction" id="tee-reveal">Reveal</button><button type="button" class="tee-button cursor-interaction" id="tee-retry">Retry</button></div>
+        <div id="tee-prediction-feedback" class="tee-feedback" aria-live="polite">Make a prediction before revealing the teaching point.</div>
+      </section>
+      <footer class="tee-footer"><span>Concept only · expert review pending</span><span>Motor rehearsal ≠ force feedback</span></footer>
+    </div>
+  </section>
+  <section data-variant="Intraoperative case room" aria-label="Intraoperative case room concept" hidden>
+    <div class="tee-product tee-case" aria-label="Intraoperative case room design">
+      <header class="tee-top"><div><span class="tee-brand">TEE Mastery</span><span class="tee-context">Case room</span></div><span class="tee-tag">Planning preview</span></header>
+      <div class="tee-intro"><div><span class="tee-eyebrow">PERIOPERATIVE REASONING</span><h2>One patient. An evolving question.</h2></div><span class="tee-status">Synthetic case</span></div>
+      <div class="tee-case-grid">
+        <aside class="tee-case-rail"><div class="tee-case-name"><span class="tee-eyebrow">MITRAL REPAIR</span><h3>From baseline to new concern</h3></div><div class="tee-stage-select" role="group" aria-label="Operative stage"><button type="button" class="cursor-interaction" data-case-stage="baseline" aria-pressed="true"><span>Pre-bypass</span><small>Establish the baseline</small></button><button type="button" class="cursor-interaction" data-case-stage="repair" aria-pressed="false"><span>Postrepair</span><small>Assess the result</small></button><button type="button" class="cursor-interaction" data-case-stage="concern" aria-pressed="false"><span>New concern</span><small>Test competing explanations</small></button></div><div class="tee-rail-note">Pathology, image quality and hemodynamic context stay connected.</div></aside>
+        <main class="tee-case-main">
+          <section class="tee-question" aria-live="polite"><span class="tee-eyebrow" id="tee-case-label">PRE-BYPASS</span><h3 id="tee-case-question">What must be established before you can judge the repair?</h3><div class="tee-caption" id="tee-case-context">Build a baseline for the valve, ventricles and loading conditions.</div></section>
+          <section class="tee-evidence-stage" aria-label="Case evidence viewer"><div class="tee-panel-heading"><h3>Evidence viewer</h3><span class="tee-tag" id="tee-evidence-state">Not requested</span></div><div class="tee-evidence-placeholder"><i data-lucide="scan-line" aria-hidden="true"></i><strong>Authentic cine placeholder</strong><span id="tee-cine-purpose">Paired views will anchor the baseline assessment.</span><span class="tee-caption">No patient images in this planning preview</span></div><div id="tee-evidence-text" class="tee-evidence-text" hidden></div></section>
+          <div class="tee-case-actions"><button type="button" id="tee-request-evidence" class="tee-button tee-primary cursor-interaction">Request evidence</button><button type="button" id="tee-open-debrief" class="tee-button cursor-interaction" aria-expanded="false" aria-controls="tee-debrief">Open debrief</button></div>
+          <section class="tee-debrief" id="tee-debrief" aria-live="polite" hidden><span class="tee-eyebrow">EXPLAIN YOUR REASONING</span><div id="tee-debrief-text"></div></section>
+          <div class="tee-case-bottom"><span>Observe</span><i data-lucide="arrow-right" aria-hidden="true"></i><span>Test</span><i data-lucide="arrow-right" aria-hidden="true"></i><span>Explain uncertainty</span></div>
+        </main>
+      </div>
+      <footer class="tee-footer"><span>Teaching concept · expert review pending</span><span>No treatment recommendations</span></footer>
+    </div>
+  </section>
+</div>
+<style>
+#tm-plan{--tee-bg:light-dark(#f7f9fa,#111a22);--tee-surface:light-dark(#ffffff,#192630);--tee-soft:light-dark(#edf3f5,#223440);--tee-ink:light-dark(#142c37,#edf5f6);--tee-muted:light-dark(#4c646f,#b3c7cf);--tee-line:light-dark(#d5e0e5,#3c515d);--tee-accent:light-dark(#006c77,#73dce0);--tee-on-accent:light-dark(#ffffff,#10272c);--tee-beam:light-dark(#b9e5e2,#224e54);--tee-probe:light-dark(#233f4f,#b0cbd5);--tee-hint:light-dark(#e3f2f0,#1b3c40)}
+#tm-plan .tee-product{background:var(--tee-bg);color:var(--tee-ink);font:400 14px/1.45 ui-sans-serif,system-ui,sans-serif;border:1px solid var(--tee-line);border-radius:18px;min-height:830px;overflow:clip;display:flex;flex-direction:column}
+#tm-plan .tee-product *{box-sizing:border-box}
+#tm-plan .tee-product h2{font-size:24px;line-height:1.2;font-weight:500;margin:6px 0 0;letter-spacing:-.5px}
+#tm-plan .tee-product h3{font-size:15px;line-height:1.4;font-weight:500;margin:0}
+#tm-plan .tee-product strong{font-weight:500}
+#tm-plan .tee-top{padding:17px 22px;background:var(--tee-surface);border-bottom:1px solid var(--tee-line);display:flex;gap:16px;justify-content:space-between;align-items:center}
+#tm-plan .tee-top>div{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#tm-plan .tee-brand{font-weight:500;letter-spacing:-.3px}
+#tm-plan .tee-context{color:var(--tee-muted);font-size:12px}
+#tm-plan .tee-tag{font-size:11px;color:var(--tee-muted);background:var(--tee-soft);padding:4px 7px;border-radius:5px;white-space:nowrap}
+#tm-plan .tee-intro{padding:25px 22px 20px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+#tm-plan .tee-eyebrow{font-size:11px;letter-spacing:1px;font-weight:500;color:var(--tee-muted)}
+#tm-plan .tee-status{font-size:11px;color:var(--tee-accent);padding-top:4px;white-space:nowrap}
+#tm-plan .tee-probe-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:18px;padding:0 22px}
+#tm-plan .tee-stage,#tm-plan .tee-controls{min-width:0;background:var(--tee-surface);border:1px solid var(--tee-line);border-radius:12px;padding:16px}
+#tm-plan .tee-panel-heading{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:9px;flex-wrap:wrap}
+#tm-plan .tee-schematic{width:100%;height:210px;display:block;color:var(--tee-ink)}
+#tm-plan .tee-guide{fill:none;stroke:var(--tee-line);stroke-width:1}
+#tm-plan .tee-shaft{fill:none;stroke:var(--tee-probe);stroke-width:11;stroke-linecap:round}
+#tm-plan .tee-beam{fill:var(--tee-beam);opacity:.9}
+#tm-plan .tee-tip{fill:var(--tee-accent)}
+#tm-plan .tee-pivot{fill:var(--tee-probe)}
+#tm-plan .tee-reading{font-size:12px;font-variant-numeric:tabular-nums;min-height:36px}
+#tm-plan .tee-caption{font-size:11px;color:var(--tee-muted)}
+#tm-plan .tee-cine{display:flex;gap:10px;background:var(--tee-soft);border-radius:8px;padding:12px;margin-top:14px}
+#tm-plan .tee-cine svg{flex:none;width:19px;height:19px;color:var(--tee-muted)}
+#tm-plan .tee-cine strong,#tm-plan .tee-cine span{display:block;font-size:12px}
+#tm-plan .tee-cine span{margin-top:4px;color:var(--tee-muted)}
+#tm-plan .tee-slider-label{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin-top:12px}
+#tm-plan .tee-slider-label output{font-variant-numeric:tabular-nums;color:var(--tee-accent)}
+#tm-plan input[type=range]{width:100%;margin:4px 0 2px;accent-color:var(--tee-accent);min-height:20px}
+#tm-plan .tee-input-note{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--tee-muted);margin-top:10px}
+#tm-plan .tee-input-note svg{width:15px;height:15px;flex:none}
+#tm-plan .tee-learning{margin:18px 22px 20px;padding:16px 18px;background:var(--tee-hint);border-radius:12px}
+#tm-plan .tee-learning h3{margin:5px 0 12px}
+#tm-plan .tee-prediction-actions,#tm-plan .tee-case-actions{display:flex;gap:8px;flex-wrap:wrap}
+#tm-plan .tee-button,#tm-plan select{font:inherit;font-size:12px;border:1px solid var(--tee-line);color:var(--tee-ink);background:var(--tee-surface);border-radius:7px;padding:9px 12px;min-height:36px}
+#tm-plan select{min-width:0;max-width:100%;flex:1}
+#tm-plan .tee-primary{background:var(--tee-accent);color:var(--tee-on-accent);border-color:var(--tee-accent)}
+#tm-plan .tee-feedback{margin-top:10px;font-size:12px;min-height:35px}
+#tm-plan .tee-footer{padding:13px 22px;margin-top:auto;border-top:1px solid var(--tee-line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--tee-muted)}
+#tm-plan .tee-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#tm-plan .tee-case-grid{display:grid;grid-template-columns:180px minmax(0,1fr);margin:0 22px 24px;gap:24px}
+#tm-plan .tee-case-rail{padding:6px 20px 0 0;border-right:1px solid var(--tee-line)}
+#tm-plan .tee-case-name h3{margin:7px 0 20px}
+#tm-plan .tee-stage-select{display:flex;flex-direction:column;gap:9px}
+#tm-plan .tee-stage-select button{border:1px solid var(--tee-line);background:var(--tee-surface);color:var(--tee-ink);border-radius:9px;text-align:left;padding:12px;font:inherit}
+#tm-plan .tee-stage-select button span,#tm-plan .tee-stage-select button small{display:block}
+#tm-plan .tee-stage-select button small{font-size:11px;margin-top:4px;color:var(--tee-muted)}
+#tm-plan .tee-stage-select button[aria-pressed=true]{background:var(--tee-accent);border-color:var(--tee-accent);color:var(--tee-on-accent)}
+#tm-plan .tee-stage-select button[aria-pressed=true] small{color:var(--tee-on-accent)}
+#tm-plan .tee-rail-note{font-size:12px;color:var(--tee-muted);margin-top:24px}
+#tm-plan .tee-case-main{min-width:0}
+#tm-plan .tee-question{min-height:105px}
+#tm-plan .tee-question h3{font-size:19px;line-height:1.3;margin:8px 0}
+#tm-plan .tee-evidence-stage{background:var(--tee-surface);border:1px solid var(--tee-line);border-radius:12px;padding:16px;margin:16px 0}
+#tm-plan .tee-evidence-placeholder{display:flex;min-height:178px;gap:10px;align-items:center;justify-content:center;flex-direction:column;padding:18px;text-align:center;background:var(--tee-soft);border-radius:7px}
+#tm-plan .tee-evidence-placeholder>svg{width:30px;height:30px;color:var(--tee-muted)}
+#tm-plan .tee-evidence-placeholder>span{font-size:12px;color:var(--tee-muted)}
+#tm-plan .tee-evidence-text{font-size:12px;margin-top:12px;color:var(--tee-muted)}
+#tm-plan .tee-debrief{margin-top:16px;padding:14px;background:var(--tee-hint);border-radius:9px;font-size:12px}
+#tm-plan .tee-debrief>div{margin-top:6px}
+#tm-plan .tee-case-bottom{display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:var(--tee-muted);font-size:11px;margin-top:20px}
+#tm-plan .tee-case-bottom svg{width:13px;height:13px}
+#tm-plan [hidden]{display:none!important}
+@media(max-width:650px){#tm-plan .tee-product{min-height:1120px}#tm-plan .tee-probe-grid{grid-template-columns:1fr}#tm-plan .tee-case-grid{grid-template-columns:1fr;gap:20px}#tm-plan .tee-case-rail{border:0;padding:0}#tm-plan .tee-stage-select{flex-direction:row;flex-wrap:wrap}#tm-plan .tee-stage-select button{flex:1;min-width:110px}#tm-plan .tee-rail-note{margin-top:12px}#tm-plan .tee-case-name h3{margin-bottom:12px}#tm-plan .tee-intro{flex-direction:column;gap:10px}#tm-plan .tee-top,#tm-plan .tee-intro,#tm-plan .tee-footer{padding-left:16px;padding-right:16px}#tm-plan .tee-probe-grid{padding:0 16px}#tm-plan .tee-learning{margin-left:16px;margin-right:16px}#tm-plan .tee-case-grid{margin-left:16px;margin-right:16px}#tm-plan .tee-context{display:none}#tm-plan .tee-product h2{font-size:22px}}
+@media(pointer:coarse){#tm-plan .tee-button,#tm-plan select,#tm-plan input[type=range]{min-height:44px}#tm-plan select{font-size:16px}}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('tm-plan');
+  if (!root) return;
+  const $ = id => root.querySelector('#' + id);
+  const bounds = { depth:[0,100], turn:[-90,90], flex:[-60,60], lateral:[-30,30], plane:[0,180] };
+  const state = { depth:45, turn:0, flex:0, lateral:0, plane:90, stage:'baseline', prediction:'', revealed:false, evidence:false, debrief:false };
+  const cases = {
+    baseline:{label:'PRE-BYPASS',question:'What must be established before you can judge the repair?',context:'Build a baseline for the valve, ventricles and loading conditions.',cine:'Paired views will anchor the baseline assessment.',evidence:'Evidence to request: baseline multiplane cine, Doppler, ventricular assessment and contemporaneous hemodynamic context.',debrief:'Describe the mechanism, ventricular findings and image limitations. State what is known, what remains uncertain and what comparison the postrepair study will need.'},
+    repair:{label:'POSTREPAIR',question:'What supports a satisfactory repair, and what still needs clarification?',context:'Compare the repair with the baseline in its current physiologic context.',cine:'Matched baseline and postrepair views will support comparison.',evidence:'Evidence to request: matched baseline and postrepair views, relevant Doppler measurements, ventricular findings and loading conditions.',debrief:'Integrate multiple views and measurements. Explain any discordance, compare the physiologic context and state the limits of your assessment.'},
+    concern:{label:'NEW CONCERN',question:'New hypotension after separation: which explanations need testing?',context:'Reassess systematically; avoid anchoring on a single image.',cine:'A targeted clip set will allow competing mechanisms to be tested.',evidence:'Evidence to request: targeted ventricular and valvular views, relevant aortic or pericardial assessment and the contemporaneous clinical context.',debrief:'Compare competing mechanisms, identify missing evidence and explain uncertainty. Describe the findings you would communicate to the clinical team; this concept supplies no treatment recommendation.'}
+  };
+  function save() {
+    if (!window.openai || typeof window.openai.setWidgetState !== 'function') return;
+    try { Promise.resolve(window.openai.setWidgetState({modelContent:{concept:'TEE Mastery planning preview',stage:cases[state.stage].label,input:'On-screen controls; motion sensors planned and disconnected',prediction:state.prediction,revealed:state.revealed},privateContent:{version:1,...state}})).catch(()=>{}); } catch (_) {}
+  }
+  function restore(snapshot) {
+    const s = snapshot && snapshot.privateContent;
+    if (!s || s.version !== 1) return;
+    for (const key of Object.keys(bounds)) if (Number.isFinite(s[key])) state[key] = Math.min(bounds[key][1],Math.max(bounds[key][0],s[key]));
+    if (Object.prototype.hasOwnProperty.call(cases,s.stage)) state.stage=s.stage;
+    if (['','plane','depth','turn'].includes(s.prediction)) state.prediction=s.prediction;
+    for (const key of ['revealed','evidence','debrief']) if(typeof s[key]==='boolean') state[key]=s[key];
+  }
+  function renderProbe() {
+    for(const key of Object.keys(bounds)){ $('tee-'+key).value=state[key]; $('tee-'+key+'-value').textContent=state[key]+(key==='depth'?'%':'°'); }
+    const x=160+state.lateral*.7, y=103+state.depth*.55, bend=state.flex*.5;
+    $('tee-probe-shaft').setAttribute('d',`M160 22 L160 ${y-30} Q${160+bend} ${y-12} ${x+bend} ${y}`);
+    $('tee-probe-tip').setAttribute('cx',x+bend); $('tee-probe-tip').setAttribute('cy',y);
+    const width=30+Math.abs(Math.sin(state.plane*Math.PI/180))*35;
+    $('tee-beam').setAttribute('d',`M${x+bend} ${y} L${x+bend-width} ${y+38} L${x+bend+width} ${y+38}Z`);
+    $('tee-beam').setAttribute('transform',`rotate(${(state.plane-90)*.3} ${x+bend} ${y})`);
+    $('tee-probe-drawing').setAttribute('transform',`rotate(${state.turn*.12} 160 22)`);
+    $('tee-position-summary').textContent=`Virtual insertion ${state.depth}% · shaft turn ${state.turn}° · flexion ${state.flex}° · lateral ${state.lateral}° · plane ${state.plane}°`;
+    $('tee-prediction').value=state.prediction;
+    $('tee-prediction-feedback').textContent=state.revealed ? (state.prediction==='plane'?'Your prediction matches the teaching point. ':'Revisit this control distinction. ')+'Multiplane control changes the electronic imaging angle without shaft rotation. Shaft turn, insertion and flexion also change what is imaged through different maneuvers. Try the controls, then retry.' : 'Make a prediction before revealing the teaching point.';
+  }
+  function renderCase(){
+    const c=cases[state.stage];
+    root.querySelectorAll('[data-case-stage]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.caseStage===state.stage)));
+    $('tee-case-label').textContent=c.label; $('tee-case-question').textContent=c.question; $('tee-case-context').textContent=c.context; $('tee-cine-purpose').textContent=c.cine;
+    $('tee-evidence-state').textContent=state.evidence?'Request outlined':'Not requested'; $('tee-evidence-text').textContent=c.evidence; $('tee-evidence-text').hidden=!state.evidence;
+    $('tee-request-evidence').textContent=state.evidence?'Evidence request shown':'Request evidence';
+    $('tee-debrief').hidden=!state.debrief; $('tee-debrief-text').textContent=c.debrief; $('tee-open-debrief').setAttribute('aria-expanded',String(state.debrief)); $('tee-open-debrief').textContent=state.debrief?'Close debrief':'Open debrief';
+  }
+  root.querySelectorAll('[data-control]').forEach(input=>{input.addEventListener('input',()=>{state[input.dataset.control]=Number(input.value);renderProbe();});input.addEventListener('change',save);});
+  $('tee-prediction').addEventListener('change',()=>{state.prediction=$('tee-prediction').value;state.revealed=false;renderProbe();save();});
+  $('tee-reveal').addEventListener('click',()=>{if(!state.prediction){$('tee-prediction-feedback').textContent='Choose a prediction first.';$('tee-prediction').focus();return;}state.revealed=true;renderProbe();save();});
+  $('tee-retry').addEventListener('click',()=>{state.prediction='';state.revealed=false;renderProbe();save();$('tee-prediction').focus();});
+  root.querySelectorAll('[data-case-stage]').forEach(button=>button.addEventListener('click',()=>{state.stage=button.dataset.caseStage;state.evidence=false;state.debrief=false;renderCase();save();}));
+  $('tee-request-evidence').addEventListener('click',()=>{state.evidence=true;renderCase();save();});
+  $('tee-open-debrief').addEventListener('click',()=>{state.debrief=!state.debrief;renderCase();save();});
+  restore(window.openai && window.openai.widgetState);renderProbe();renderCase();
+  window.addEventListener('openai:set_globals',event=>{if(event.detail && event.detail.globals && event.detail.globals.widgetState){restore(event.detail.globals.widgetState);renderProbe();renderCase();}});
+  if(globalThis.Tweak){
+    const probeDesign={cornerRadius:18,showGrid:true};
+    const caseDesign={cornerRadius:18};
+    const probe=root.querySelector('.tee-probe'),caseRoom=root.querySelector('.tee-case');
+    const p=new Tweak({container:probe,onChange:()=>{probe.style.borderRadius=probeDesign.cornerRadius+'px';root.querySelector('.tee-guide').style.visibility=probeDesign.showGrid?'visible':'hidden';}});
+    p.addSlider(probeDesign,'cornerRadius',{label:'Window corner radius',min:0,max:24,unit:'px'});p.addToggle(probeDesign,'showGrid',{label:'Schematic reference grid'});
+    const c=new Tweak({container:caseRoom,onChange:()=>{caseRoom.style.borderRadius=caseDesign.cornerRadius+'px';}});
+    c.addSlider(caseDesign,'cornerRadius',{label:'Window corner radius',min:0,max:24,unit:'px'});
+  }
+})();
+</script>
